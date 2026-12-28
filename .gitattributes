@@ -1,0 +1,12 @@
+* text=auto eol=lf
+
+*.webp binary
+js/dist/** -diff
+
+/.gitattributes export-ignore
+/.github export-ignore
+/.gitignore export-ignore
+/assets export-ignore
+/js/package-lock.json export-ignore
+/js/tests export-ignore
+/tests export-ignore
